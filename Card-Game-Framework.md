@@ -1,7 +1,3 @@
 # Card Instances
-In this project I've created 3 different card games that the player can play.
-
-
-(Screenshots and additional information about your work.)
-
-(Additional information can include technical details, UML, unique ways you solved the challenge, etc. This is important - the details you add will impact your grade.)
+In this project I've created 3 different card games that the player can play.  Each card game has its own set of rules on how to play.
+![Screenshot 2024-12-10 232008](https://github.com/user-attachments/assets/48d7951f-14e8-4d65-af6f-f963ce5c5e02)
