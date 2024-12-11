@@ -1,5 +1,6 @@
-Title
-Description (brief general description of the project)
+# Card Instances
+In this project I've created 3 different card games that the player can play.
+
 
 (Screenshots and additional information about your work.)
 
