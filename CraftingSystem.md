@@ -1,5 +1,5 @@
-Title
-Description (brief general description of the project)
+# What is this project about?
+Crafting system is a shopping game were you are able to get different items to make recipes.  
 
 (Screenshots and additional information about your work.)
 
