@@ -1,4 +1,4 @@
-Title Description 
+# Crafting System WPF
 (brief general description of the project)
 
 Screenshots and additional information about your work.
