@@ -1,6 +1,4 @@
-# Crafting System WPF
-(brief general description of the project)
+# What is this project about?
+In this project you are able to flip through different pictures to and the player has its own inventory.
 
-Screenshots and additional information about your work.
-
-Additional information can include technical details, UML, unique ways you solved the challenge, etc. This is important - the details you add will impact your grade.
+![Screenshot 2024-12-10 231822](https://github.com/user-attachments/assets/e5ae5750-ad66-41da-9f1b-0fc891ecb34a)
